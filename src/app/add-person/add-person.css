@@ -1,0 +1,27 @@
+form {
+  max-width: 650px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 160px 1fr;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.address {
+  background-color: #efefef;
+  padding: 12px 10px 4px 10px;
+  margin: 14px 0;
+}
+
+input {
+  padding: 6px 8px;
+  border: 1px solid #888;
+}
+
+button {
+  width: 220px;
+  padding: 6px 12px;
+  cursor: pointer;
+}

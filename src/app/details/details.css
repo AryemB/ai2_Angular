@@ -1,0 +1,46 @@
+.details-container {
+  max-width: 420px;
+}
+
+.details-container > div:first-child {
+  margin-bottom: 12px;
+}
+
+.person {
+  border: 1px solid #333;
+  background-color: #fff;
+  padding: 16px 20px;
+}
+
+.person h2 {
+  margin-top: 0;
+  margin-bottom: 12px;
+}
+
+.info,
+.address {
+  display: grid;
+  grid-template-columns: 110px 1fr;
+  gap: 6px 12px;
+  margin: 0;
+}
+
+.address {
+  margin-top: 12px;
+  padding: 10px 0;
+  background-color: #efefef;
+}
+
+dt {
+  font-weight: 500;
+}
+
+dd {
+  margin: 0;
+}
+
+.alert {
+  padding: 12px;
+  background-color: #ffe6e6;
+  border: 1px solid #cc0000;
+}
