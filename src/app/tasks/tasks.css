@@ -1,0 +1,97 @@
+.container {
+  max-width: 900px;
+  margin: 20px auto;
+}
+
+.tasks {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.task {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 16px;
+  border: 1px solid #000;
+  background-color: rgba(255, 255, 255, 0.85);
+}
+
+.title {
+  flex: 1;
+}
+
+.deadline span {
+  display: inline-block;
+  background-color: orange;
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+}
+
+.task.completed .title,
+.task.completed .deadline {
+  text-decoration: line-through;
+}
+
+.task.completed .deadline span {
+  opacity: 0.55;
+}
+
+.new-task {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  box-sizing: border-box;
+  margin-bottom: 18px;
+}
+
+.form-group {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.form-group:first-child {
+  flex: 1;
+}
+
+.form-control {
+  padding: 4px 8px;
+  border: 1px solid #888;
+  border-radius: 2px;
+  font-size: 14px;
+  box-sizing: border-box;
+}
+
+#title.form-control {
+  width: 100%;
+}
+
+#deadline.form-control {
+  width: 190px;
+}
+
+.btn {
+  padding: 5px 12px;
+  border: 1px solid #888;
+  border-radius: 2px;
+  background-color: #efefef;
+  cursor: pointer;
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.archive-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 14px;
+}
